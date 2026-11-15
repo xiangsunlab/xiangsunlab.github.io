@@ -103,7 +103,7 @@ publications: [
     "locator": "3406–3418 (2026).",
     "doiUrl": "https://doi.org/10.1021/acs.jpclett.5c04090",
     "specialIssue": "Future Leaders in Physical Chemistry",
-    "specialIssueUrl": "https://pubs.acs.org/curated-content?journal=jpclcd&ref=feature",
+    "specialIssueUrl": "https://pubs.acs.org/collection/135581/Future-Leaders-in-Physical-Chemistry",
     "image": "/web-pics/paper-51-toc.png",
     "imageAlt": "Illustration of correlated bath effects"
   },

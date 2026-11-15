@@ -17,21 +17,30 @@ const page = await getPageData("join");
 <div class="opportunity-list">
     {page.opportunities.map((opportunity, index) => {
     
-      const isExternal = opportunity.linkUrl && opportunity.linkUrl.startsWith("http");
+      const links = opportunity.links ?? (opportunity.linkUrl
+        ? [{ linkLabel: opportunity.linkLabel, linkUrl: opportunity.linkUrl }]
+        : []);
       
       return (
         <article data-reveal style={`--reveal-delay: ${index * 80}ms`}>
           <h2>{opportunity.title}</h2>
           <p set:html={parseInlineMarkdown(opportunity.description)}></p>
           
-          {opportunity.linkUrl && (
-            <a 
-              href={opportunity.linkUrl} 
-              target={isExternal ? "_blank" : undefined} 
-              rel={isExternal ? "noreferrer" : undefined}
-            >
-              {opportunity.linkLabel} <span aria-hidden="true">{isExternal ? "↗" : "→"}</span>
-            </a>
+          {links.length > 0 && (
+            <div class="opportunity-links">
+              {links.map((link) => {
+                const isExternal = link.linkUrl.startsWith("http");
+                return (
+                  <a
+                    href={link.linkUrl}
+                    target={isExternal ? "_blank" : undefined}
+                    rel={isExternal ? "noreferrer" : undefined}
+                  >
+                    {link.linkLabel} <span aria-hidden="true">{isExternal ? "↗" : "→"}</span>
+                  </a>
+                );
+              })}
+            </div>
           )}
           
           {opportunity.email && (
@@ -92,6 +101,12 @@ const page = await getPageData("join");
   article a {
     color: var(--color-purple);
     font-weight: 800;
+  }
+
+  .opportunity-links {
+    display: grid;
+    justify-items: start;
+    gap: 0.65rem;
   }
 
   .student-highlight {

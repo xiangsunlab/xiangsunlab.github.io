@@ -11,22 +11,38 @@ qualities: [
 ]
 opportunities: [
   {
+    "title": "PhD Graduate Students – NYU Shanghai Track",
+    "description": "The Sun group is currently accepting new graduate students. If you are interested in joining the group, please contact Professor Sun. We will only consider motivated students who put our group as their first choice. Prospective graduate student applicants should apply for the **NYU Shanghai-track Chemistry or Physics PhD Programs**.",
+    "links": [
+      {
+        "linkLabel": "NYU Shanghai-Track Chemistry PhD Program",
+        "linkUrl": "https://shanghai.nyu.edu/page/chemistry-phd-program"
+      },
+      {
+        "linkLabel": "NYU Shanghai-Track Physics PhD Program",
+        "linkUrl": "https://shanghai.nyu.edu/page/physics-phd-program"
+      }
+    ]
+  },
+  {
+    "title": "Master's and PhD Graduate Students – NET Program",
+    "description": "We also accept master’s and PhD students from the **NET program (NYU Shanghai–East China Normal University Joint Graduate Training Program)**. Students are officially enrolled in the **ECNU School of Physics** as theoretical physics majors and conduct research within our group.",
+    "links": [
+      {
+        "linkLabel": "NET Program",
+        "linkUrl": "https://netprogram.shanghai.nyu.edu/"
+      },
+      {
+        "linkLabel": "ECNU School of Physics",
+        "linkUrl": "https://phy.ecnu.edu.cn/"
+      },
+    ]
+  },
+  {
     "title": "Postdocs",
     "description": "If you are interested in joining the group, please prepare a cover letter with a brief description of research accomplishments and interests, a curriculum vitae with a list of publications, and contact information for three references. The postdoc opening and application instructions can be found here.",
     "linkLabel": "View Postdoc Openings",
     "linkUrl": "/postdoc-opening",
-  },
-  {
-    "title": "PhD Graduate Students – NYU Shanghai Track",
-    "description": "The Sun group is currently accepting new graduate students. If you are interested in joining the group, please contact Professor Sun. We will only consider motivated students who put our group as their first choice. Prospective graduate student applicants should apply for the NYU Shanghai-track Chemistry PhD Program.",
-    "linkLabel": "NYU Shanghai-Track Chemistry PhD Program",
-    "linkUrl": "https://shanghai.nyu.edu/page/chemistry-phd-program"
-  },
-  {
-    "title": "Master's and PhD Graduate Students – ECNU Track",
-    "description": "We also accept master’s and PhD students from the N.E.T. program (NYU Shanghai–ECNU Joint Graduate Training Program). Students are officially enrolled in the ECNU School of Physics as theoretical physics majors and conduct research within our group.",
-    "linkLabel": "N.E.T. Program",
-    "linkUrl": "https://netprogram.shanghai.nyu.edu/"
   },
   {
     "title": "Undergraduate Students",

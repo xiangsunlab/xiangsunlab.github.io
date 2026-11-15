@@ -136,6 +136,14 @@ groups: [
         "orcidUrl": "",
         "project": "Ultrafast dynamics and spectroscopy of liquids",
         "image": "/web-pics/people-zhiqian-xu.jpg"
+      },
+      {
+        "name": "Zixuan Guo",
+        "role": "Undergraduate Student",
+        "education": "New York University Shanghai",
+        "orcidUrl": "",
+        "project": "Nonadiabatic molecular dynamics methods",
+        "image": "/web-pics/people-zixuan-guo.jpg"
       }
     ]
   },
