@@ -45,8 +45,23 @@ profiles: [
   }
 ]
 publications: [
-    {
+  {
+    "number": 55,
+    "publication-type": "Review",
+    "year": "2026",
+    "authors": "Xiang Sun*",
+    "title": "Fermi's Golden Rule Rate Theories for Charge and Energy Transfer in Complex Condensed-Phase Systems",
+    "journal": "Chem. Phys. Rev. 7 (2026).",
+    "journalName": "Chem. Phys. Rev.",
+    "volume": "7",
+    "locator": "ASAP(2026).",
+    "doiUrl": "https://doi.org/10.1063/5.0361785",
+    "image": "/web-pics/paper-55-toc.png",
+    "imageAlt": "Illustration of Fermi golden rule"
+  },
+  {
     "number": 54,
+    "publication-type": "Article",
     "year": "2026",
     "authors": "Hao Zeng, Xiang Sun*",
     "title": "Multilayer Multistate Reaction Coordinate Model for Nonadiabatic Dynamics in Open Quantum Systems",
@@ -58,11 +73,12 @@ publications: [
     "preprintUrl": "https://doi.org/10.26434/chemrxiv.15007616/v2",
     "specialIssue": "Developments of Theoretical and Computational Chemistry Methods in Asia",
     "specialIssueUrl": "https://pubs.acs.org/collection/6048/Developments-of-Theoretical-and-Computational",
-    "image": "/web-pics/paper-53-toc.png",
+    "image": "/web-pics/paper-54-toc.png",
     "imageAlt": "Illustration of multistate model"
   },
   {
     "number": 53,
+    "publication-type": "Article",
     "year": "2026",
     "authors": "Zailing Song, Zengkui Liu, Fei Xia, Yuwei Zhang*, Xiang Sun*",
     "title": "Coarse-Grained Nonadiabatic Dynamics in Disordered Condensed Phases",
@@ -71,7 +87,7 @@ publications: [
     "volume": "22",
     "locator": "9311-9331 (2026).",
     "doiUrl": "https://doi.org/10.1021/acs.jctc.6c01363",
-    "image": "/web-pics/paper-54-toc.png",
+    "image": "/web-pics/paper-53-toc.png",
     "imageAlt": "Illustration of coarse-grained nonadiabatic dynamics"
   },
   {
