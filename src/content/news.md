@@ -13,7 +13,7 @@ items: [
   {
     "title": "Xiang's review paper on Fermi's Golden Rule rate theories is accepted by Chem Phys Rev!",
     "date": "2026-11-30",
-    "content": "Congrats, Xiang's review paper on Fermi's Golden Rule (FGR) rate theories has been accepted by JCTC!\n\n- Xiang Sun, [Fermi’s Golden Rule Rate Theories for Charge and Energy Transfer in Complex Condensed-Phase Systems](https://doi.org/10.1063/5.0361785), *Chem. Phys. Rev.* (DOI: 10.1063/5.03617858)",
+    "content": "Congrats, Xiang's review paper on Fermi's Golden Rule (FGR) rate theories has been accepted by Chem. Phys. Rev.!\n\n- Xiang Sun, [Fermi’s Golden Rule Rate Theories for Charge and Energy Transfer in Complex Condensed-Phase Systems](https://doi.org/10.1063/5.0361785), *Chem. Phys. Rev.* (DOI: 10.1063/5.03617858)",
   },
   {
     "title": "Hao's paper on multilayer MRC model is accepted by JCTC!",
