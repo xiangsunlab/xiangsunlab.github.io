@@ -51,10 +51,10 @@ publications: [
     "year": "2026",
     "authors": "Xiang Sun*",
     "title": "Fermi's Golden Rule Rate Theories for Charge and Energy Transfer in Complex Condensed-Phase Systems",
-    "journal": "Chem. Phys. Rev. 7 (2026).",
+    "journal": "Chem. Phys. Rev. 7, 041303 (2026).",
     "journalName": "Chem. Phys. Rev.",
     "volume": "7",
-    "locator": "ASAP(2026).",
+    "locator": "041303 (2026).",
     "doiUrl": "https://doi.org/10.1063/5.0361785",
     "image": "/web-pics/paper-55-toc.png",
     "imageAlt": "Illustration of Fermi golden rule"
